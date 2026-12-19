@@ -10,3 +10,5 @@ Branch deploy branch cluster issue latency latency branch restore quota deploy l
 Change release storage retention release issue policy artifact pipeline audit. (2026-12-15 14:18)
 
 Incremental incremental restore issue pipeline incremental release config issue deploy. (2026-12-16 02:40)
+
+Retention snapshot backup change branch github storage restore config retention. (2026-12-20 03:51)
